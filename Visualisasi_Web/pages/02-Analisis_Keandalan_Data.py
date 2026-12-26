@@ -19,27 +19,27 @@ df_op_gmm = read_csv_from_hdfs(PATHS_GMM["operator"])
 
 # Mapping nama 
 GMM_LABELS = {
-    0: "Klaster 0 — Keandalan Sangat Tinggi (Outlier Aktif)",
-    1: "Klaster 1 — Data Andal & Sangat Segar",
-    2: "Klaster 2 — Data Menengah / Segar tapi SAM Rendah",
-    3: "Klaster 3 — Data Rendah / Jarang Diperbarui",
-    4: "Klaster 4 — Data Sangat Rendah / Tidak Terverifikasi"
+    0: "Klaster 0 — Data tua & Adopsi sedikit",
+    1: "Klaster 1 — Data pasif & Banyak",
+    2: "Klaster 2 — Adopsi banyak & Data menengah",
+    3: "Klaster 3 — Terbaru",
+    4: "Klaster 4 — Distribusi Urban Menengah"
 }
 
 GMM_SHORT = {
-    0: "K0 — Outlier Aktif",
-    1: "K1 — Andal & Segar",
-    2: "K2 — Menengah",
-    3: "K3 — Jarang Diperbarui",
-    4: "K4 — Sangat Rendah"
+    0: "K0 — Data tua & Adopsi sedikit",
+    1: "K1 — Data pasif & Banyak",
+    2: "K2 — Adopsi banyak & Data menengah",
+    3: "K3 — Terbaru",
+    4: "K4 — Distribusi Urban Menengah"
 }
 
 PALETTE_MAP = {
-    "K0 — Outlier Aktif": "#FAA275",      
-    "K1 — Andal & Segar": "#FF8C61",      
-    "K2 — Menengah": "#CE6A85",      
-    "K3 — Jarang Diperbarui": "#985277",            
-    "K4 — Sangat Rendah": "#5C374C",   
+    "K0 — Data tua & Adopsi sedikit": "#FAA275",      
+    "K1 — Data pasif & Banyak": "#FF8C61",      
+    "K2 — Adopsi banyak & Data menengah": "#CE6A85",      
+    "K3 — Terbaru": "#985277",            
+    "K4 — Distribusi Urban Menengah": "#5C374C",   
 }
 
 if not df_stats.empty:
