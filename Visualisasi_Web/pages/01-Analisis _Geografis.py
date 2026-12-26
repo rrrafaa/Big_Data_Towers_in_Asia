@@ -11,9 +11,9 @@ st.caption("Eksplorasi Menyeluruh Karakteristik Spasial, Hierarki Operator, Jang
 
 # Definisikan nama klaster agar lebih informatif secara bisnis
 CLUSTER_LABELS = {
-    0: "Cluster 0 (Filipina / Urban Padat)",
-    1: "Cluster 1 (Indonesia / Heterogen)",
-    2: "Cluster 2 (Malaysia-Singapura / Modern)",
+    0: "Cluster 0 (Malaysia-Singapura / Modern)",
+    1: "Cluster 1 (Maritim /Kepulauan / Perbatasan)",
+    2: "Cluster 2 (Filipina / Urban Padat)",
     3: "Cluster 3 (Mainland ASEAN / Rural-Suburban)",
     4: "Cluster 4 (Kawasan Perbatasan / Khusus)"
 }
@@ -50,8 +50,6 @@ if not df_stats.empty:
                 delta=f"Radius: {float(row['avg_range_radius']):.1f}m"
             )
             st.caption(f"Avg Sampel Sinyal: **{float(row['avg_sample_count']):.1f}**")
-            
-    st.write("#") 
 
     with chart_card("Peta Eksplorasi Spasial Telekomunikasi ASEAN", 
                     "Pilih tab di bawah untuk melihat pola makro (Centroid) atau sebaran langsung di lapangan (Riil/Detail)"):
@@ -173,7 +171,7 @@ with main_col2:
 st.write("---")
 
 # Tab Data Mentah HDFS
-with st.expander("🔍 Lihat Struktur Data Mentah Langsung dari HDFS"):
+with st.expander("Struktur Data Mentah Langsung dari HDFS"):
     tab_stats, tab_hier, tab_tech, tab_area = st.tabs(["Stats Utama", "Hierarki Lengkap", "Teknologi", "Wilayah"])
     with tab_stats:
         st.dataframe(df_stats, use_container_width=True)
